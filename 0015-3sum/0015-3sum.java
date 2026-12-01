@@ -2,37 +2,34 @@ class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
         List<List<Integer>> ans = new ArrayList<>();
         Arrays.sort(nums);
-        for(int k=0;k<nums.length;k++){
-            if (k > 0 && nums[k] == nums[k - 1])continue;
-            int fixer=nums[k];
-            int i=k+1;
-            int j=nums.length-1;
-            while(i<j){
-                List<Integer> temp = new ArrayList<>();
-                if(fixer==-(nums[i]+nums[j])){
-                    temp.add(nums[k]);
-                    temp.add(nums[i]);
-                    temp.add(nums[j]);
-                    i++;
-                    j--;
-                    while (i < j && nums[i] == nums[i - 1]) {
-                        i++;
+        int n = nums.length;
+        for (int i = 0; i < n - 2; i++) {
+            if (i > 0 && nums[i] == nums[i - 1]) {
+                continue;
+            }
+            int left = i + 1;
+            int right = n - 1;
+            while (left < right) {
+                int sum = nums[i] + nums[left] + nums[right];
+                if (sum == 0) {
+                    ans.add(Arrays.asList(nums[i], nums[left], nums[right]));
+                    left++;
+                    right--;
+                    while (left < right && nums[left] == nums[left - 1]) {
+                        left++;
                     }
-                    while (i < j && nums[j] == nums[j + 1]) {
-                            j--;
-                    }
-                    if(temp.size()!=0){
-                    ans.add(temp);
+                    while (left < right && nums[right] == nums[right + 1]) {
+                        right--;
                     }
                 }
-                else if(fixer>-(nums[i]+nums[j])){
-                    j--;
+                else if (sum < 0) {
+                    left++;
                 }
-                else{
-                    i++;
+                else {
+                    right--;
                 }
             }
         }
-        return ans;        
+        return ans;
     }
 }
