@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0015-3sum) |
 | [0061-rotate-list](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0061-rotate-list) |
+| [0189-rotate-array](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0007-reverse-integer) |
+| [0189-rotate-array](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0189-rotate-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
 ## Sliding Window
 |  |
