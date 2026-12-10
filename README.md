@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0692-top-k-frequent-words) |
 | [0860-lemonade-change](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0860-lemonade-change) |
 | [0989-add-to-array-form-of-integer](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0989-add-to-array-form-of-integer) |
+| [1046-last-stone-weight](https://github.com/Nischal-Mahajan/Leetcode/tree/master/1046-last-stone-weight) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nischal-Mahajan/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1833-maximum-ice-cream-bars](https://github.com/Nischal-Mahajan/Leetcode/tree/master/1833-maximum-ice-cream-bars) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nischal-Mahajan/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/Nischal-Mahajan/Leetcode/tree/master/0692-top-k-frequent-words) |
+| [1046-last-stone-weight](https://github.com/Nischal-Mahajan/Leetcode/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
